@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fini Game — Aprende a manejar tu plata desde cero</title>
-<meta name="description" content="Fini Game: mejora tus finanzas con lecciones cortas y entretenidas. Fácil, rápido, útil. Ya disponible en la web; Android e iPhone, muy pronto. Una app de Finanzas Chile.">
+<title>Fini Game: aprende a manejar tu plata desde cero</title>
+<meta name="description" content="Fini Game: aprende a manejar tu plata con lecciones de 5 minutos hechas para Chile. Ya disponible en la web. Una app de Finanzas Chile.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Fini Game — Aprende a manejar tu plata desde cero">
-<meta property="og:description" content="Mejora tus finanzas con lecciones cortas y entretenidas. Lecciones de 3 minutos. Hecho para Chile.">
+<meta property="og:title" content="Fini Game: aprende a manejar tu plata desde cero">
+<meta property="og:description" content="Fini Game: aprende a manejar tu plata con lecciones de 5 minutos hechas para Chile. Ya disponible en la web. Una app de Finanzas Chile.">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -15,9 +15,6 @@
 <link rel="stylesheet" href="assets/fini-game.css">
 <style>
   /* Estilos propios de la versión estática (reemplazan los formularios) */
-  .store-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px}
-  .btn-soon{opacity:.55;cursor:default;pointer-events:none}
-  .beta-section .store-ctas{margin-bottom:12px}
   .faq-item a{color:var(--purple);font-weight:700;text-decoration:underline}
 </style>
 </head>
@@ -33,21 +30,19 @@
 
   <!-- HERO -->
   <section class="fini-hero" data-astro-cid-s5qrnmmc>
-    <div class="hero-deco-l" data-astro-cid-s5qrnmmc></div>
-    <div class="hero-deco-r" data-astro-cid-s5qrnmmc></div>
-    <div class="fini-walk-stage" aria-hidden="true" data-astro-cid-s5qrnmmc>
-      <video class="fini-walk-video" src="assets/fini-descansando.mp4" autoplay loop muted playsinline disablepictureinpicture data-astro-cid-s5qrnmmc></video>
-    </div>
-    <h1 data-astro-cid-s5qrnmmc>Aprende a manejar<br data-astro-cid-s5qrnmmc>tu plata <span class="c-mint" data-astro-cid-s5qrnmmc>desde cero</span></h1>
-    <p class="hero-sub" data-astro-cid-s5qrnmmc>Mejora tus finanzas con lecciones cortas y entretenidas.<br data-astro-cid-s5qrnmmc>Lecciones de 3 minutos. Hecho para Chile.</p>
-    <div class="hero-ctas" data-astro-cid-s5qrnmmc>
-      <div class="hero-beta-intro" data-astro-cid-s5qrnmmc>
-        <p class="hero-beta-title" data-astro-cid-s5qrnmmc>¡Ya puedes jugar Fini Game en la web!</p>
-        <p class="hero-beta-desc" data-astro-cid-s5qrnmmc>Juega gratis desde tu navegador. Las apps para Android e iPhone están en versión de prueba y muy pronto estarán disponibles.</p>
-        <div class="store-ctas" data-astro-cid-s5qrnmmc>
-          <a href="https://app.finigame.cl/" class="btn-lime-hero" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>JUGAR AQUÍ →</a>
+    <div class="hero-grid" data-astro-cid-s5qrnmmc>
+      <div class="hero-text" data-astro-cid-s5qrnmmc>
+        <div class="hero-badge" data-astro-cid-s5qrnmmc><span class="hero-badge-dot" data-astro-cid-s5qrnmmc></span>Ya disponible en la web</div>
+        <h1 data-astro-cid-s5qrnmmc>Aprende a manejar tu plata <span class="c-mint" data-astro-cid-s5qrnmmc>desde cero</span></h1>
+        <p class="hero-sub" data-astro-cid-s5qrnmmc>Lecciones de 5 minutos para salir de deudas, ordenar tu presupuesto y empezar a invertir. Gratis y hecho para Chile.</p>
+        <div class="hero-cta-row" data-astro-cid-s5qrnmmc>
+          <a href="https://app.finigame.cl/" class="btn-lime-hero" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>Jugar gratis en la web →</a>
         </div>
-        <p class="hero-beta-note" style="margin-top:12px" data-astro-cid-s5qrnmmc>✅ Disponible en la web. 🧪 Android e iPhone, muy pronto.</p>
+        <p class="hero-beta-note" data-astro-cid-s5qrnmmc>Juega desde el navegador de tu celular o computador, sin descargar nada.</p>
+        <div class="hero-proof" data-astro-cid-s5qrnmmc><strong data-astro-cid-s5qrnmmc>+95.000</strong><span data-astro-cid-s5qrnmmc>personas ya aprenden con Finanzas Chile</span></div>
+      </div>
+      <div class="hero-phone" data-astro-cid-s5qrnmmc>
+        <img src="assets/fini-celular-inicio.webp" width="956" height="2000" alt="Pantalla de inicio de Fini Game con la ruta de 7 mundos: Mentalidad, Presupuesto, Deudas, Protección, Invertir, Portafolio y Libertad" fetchpriority="high" data-astro-cid-s5qrnmmc>
       </div>
     </div>
   </section>
@@ -55,9 +50,9 @@
   <!-- STATS -->
   <div class="stats-bar" data-astro-cid-s5qrnmmc>
     <div class="stats-inner" data-astro-cid-s5qrnmmc>
-      <div class="stat" data-astro-cid-s5qrnmmc><strong class="c-mint" data-astro-cid-s5qrnmmc>+95.000</strong><span data-astro-cid-s5qrnmmc>personas ya aprenden con Finanzas.Chile</span></div>
+      <div class="stat" data-astro-cid-s5qrnmmc><strong class="c-mint" data-astro-cid-s5qrnmmc>7</strong><span data-astro-cid-s5qrnmmc>mundos de aprendizaje</span></div>
       <div class="stat" data-astro-cid-s5qrnmmc><strong class="c-violet" data-astro-cid-s5qrnmmc>+130</strong><span data-astro-cid-s5qrnmmc>lecciones</span></div>
-      <div class="stat" data-astro-cid-s5qrnmmc><strong class="c-lime" data-astro-cid-s5qrnmmc>3 min</strong><span data-astro-cid-s5qrnmmc>por lección</span></div>
+      <div class="stat" data-astro-cid-s5qrnmmc><strong class="c-lime" data-astro-cid-s5qrnmmc>5 min</strong><span data-astro-cid-s5qrnmmc>por lección</span></div>
     </div>
   </div>
 
@@ -162,7 +157,7 @@
   <h3 data-astro-cid-s5qrnmmc>Fini Game</h3>
   <p data-astro-cid-s5qrnmmc>Aprende sobre finanzas personales jugando. Aprender a manejar tu plata no debería costar.</p>
   <ul class="plan-list" data-astro-cid-s5qrnmmc>
-  <li data-astro-cid-s5qrnmmc>Más de 130 lecciones de 3 minutos</li>
+  <li data-astro-cid-s5qrnmmc>Más de 130 lecciones de 5 minutos</li>
   <li data-astro-cid-s5qrnmmc>Mapa de Fini con tu progreso</li>
   <li data-astro-cid-s5qrnmmc>Mini-retos y decisiones con la plata de Fini</li>
   <li data-astro-cid-s5qrnmmc>Racha diaria</li>
@@ -268,7 +263,7 @@
   <div class="faq-list" data-astro-cid-s5qrnmmc>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
   <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Qué es Fini Game?</h3></summary>
-  <p data-astro-cid-s5qrnmmc>Es una app para aprender a manejar tu plata desde cero, con lecciones de 3 minutos hechas para Chile. Es de Finanzas Chile.</p>
+  <p data-astro-cid-s5qrnmmc>Es una app para aprender a manejar tu plata desde cero, con lecciones de 5 minutos hechas para Chile. Es de Finanzas Chile.</p>
   </details>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
   <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Cuánto cuesta Fini Game?</h3></summary>
@@ -304,15 +299,15 @@
   </details>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
   <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Cuándo llega Fini PRO?</h3></summary>
-  <p data-astro-cid-s5qrnmmc>¡Próximamente! Llegará cuando Fini Game esté disponible en Play Store y App Store. Hoy puedes jugar gratis Fini Game en <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a>, que todavía no incluye Fini PRO.</p>
+  <p data-astro-cid-s5qrnmmc>¡Próximamente! Llegará cuando Fini Game esté disponible en Play Store y App Store. Hoy puedes jugar gratis Fini Game en la web, en <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a>, que todavía no incluye Fini PRO.</p>
   </details>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
-  <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Está disponible para iPhone?</h3></summary>
-  <p data-astro-cid-s5qrnmmc>Ya puedes jugar Fini Game desde el navegador de tu iPhone en <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a>. Las apps para iPhone y Android están en versión de prueba y llegan muy pronto.</p>
+  <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Puedo jugar desde el iPhone?</h3></summary>
+  <p data-astro-cid-s5qrnmmc>Sí. Fini Game ya está disponible en la web, así que puedes jugar desde el navegador de tu iPhone, tu Android o tu computador, en <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a>. Las apps de App Store y Play Store vienen pronto.</p>
   </details>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
   <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Cómo empiezo a jugar?</h3></summary>
-  <p data-astro-cid-s5qrnmmc>Entra a <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a> desde tu navegador y empieza gratis. Las apps para Android e iPhone llegan muy pronto.</p>
+  <p data-astro-cid-s5qrnmmc>Entra a <a href="https://app.finigame.cl/" target="_blank" rel="noopener" data-astro-cid-s5qrnmmc>app.finigame.cl</a> desde tu celular o tu computador y empieza gratis. No necesitas descargar nada.</p>
   </details>
   <details class="faq-item" data-astro-cid-s5qrnmmc>
   <summary data-astro-cid-s5qrnmmc><h3 data-astro-cid-s5qrnmmc>¿Qué voy a aprender?</h3></summary>
@@ -325,19 +320,15 @@
   </div>
   </section>
 
-  <!-- DESCARGA (reemplaza el formulario beta) -->
+  <!-- JUGAR (reemplaza el formulario beta) -->
   <section class="beta-section" id="descargar" data-astro-cid-s5qrnmmc>
     <div class="beta-deco" data-astro-cid-s5qrnmmc></div>
     <div class="beta-inner" data-astro-cid-s5qrnmmc>
-      <div class="beta-badge" data-astro-cid-s5qrnmmc>✅ Disponible en la web</div>
-      <h2 data-astro-cid-s5qrnmmc>Juega<br data-astro-cid-s5qrnmmc><span class="c-lime" data-astro-cid-s5qrnmmc>Fini Game</span></h2>
-      <p data-astro-cid-s5qrnmmc>Gratis desde tu navegador. Las apps para Android e iPhone están en versión de prueba y llegan muy pronto.</p>
-      <div class="store-ctas" data-astro-cid-s5qrnmmc>
-        <a href="https://app.finigame.cl/" class="beta-btn" target="_blank" rel="noopener" style="text-decoration:none" data-astro-cid-s5qrnmmc>JUGAR AQUÍ →</a>
-        <span class="beta-btn btn-soon" aria-disabled="true" data-astro-cid-s5qrnmmc>Google Play · Próximamente</span>
-        <span class="beta-btn btn-soon" aria-disabled="true" data-astro-cid-s5qrnmmc>App Store · Próximamente</span>
-      </div>
-      <p class="beta-fine" data-astro-cid-s5qrnmmc>Web hoy · Android e iPhone, muy pronto</p>
+      <div class="beta-badge" data-astro-cid-s5qrnmmc>✅ Ya disponible en la web</div>
+      <h2 data-astro-cid-s5qrnmmc>Juega <span class="c-lime" data-astro-cid-s5qrnmmc>Fini Game</span> gratis</h2>
+      <p data-astro-cid-s5qrnmmc>Entra desde el navegador de tu celular o computador. No necesitas descargar nada.</p>
+      <a href="https://app.finigame.cl/" class="beta-btn" target="_blank" rel="noopener" style="text-decoration:none" data-astro-cid-s5qrnmmc>Jugar gratis en la web →</a>
+      <p class="beta-fine" data-astro-cid-s5qrnmmc>Gratis · Apps de Play Store y App Store, próximamente</p>
     </div>
   </section>
 
